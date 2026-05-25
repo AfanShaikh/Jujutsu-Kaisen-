@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #080a0c;
+  color: #f0f6fc;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  line-height: 1.75;
+  margin: 0;
+  padding: 0;
+  --accent: #00e5ff;
+  --secondary: #9d4edd;
+  --bg-card: #12151a;
+  --border: #21262d;
+  --text-muted: #8b949e;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 60px 20px;
+  background:
+    radial-gradient(circle at top right, rgba(157, 78, 221, 0.05), transparent),
+    radial-gradient(circle at bottom left, rgba(0, 229, 255, 0.05), transparent);
+}
+
+.wrapper {
+  max-width: 1000px;
+  width: 100%;
+  background: var(--bg-card);
+  padding: 4rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.Profile {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.Profile::after {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    var(--secondary),
+    var(--accent),
+    transparent
+  );
+}
+
+.Profile img {
+  width: 180px;
+  height: 180px;
+  border-radius: 24px;
+  object-fit: cover;
+  transform: rotate(-2deg);
+  border: 2px solid var(--accent);
+  box-shadow: 10px 10px 0px var(--secondary);
+  transition: transform 0.4s ease;
+}
+
+.Profile h1 {
+  font-size: 4rem;
+  margin: 0;
+  font-weight: 900;
+  text-transform: uppercase;
+  background: linear-gradient(to bottom, #fff 30%, var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin: 3rem 0 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+h2::before {
+  content: "";
+  width: 40px;
+  height: 4px;
+  background: var(--secondary);
+  border-radius: 2px;
+}
+
+p {
+  font-size: 1.15rem;
+  color: #b1bac4;
+  margin-bottom: 2rem;
+}
+
+.tbl {
+  width: 100%;
+  border-spacing: 0;
+  margin: 3rem 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tbl th {
+  background-color: transparent;
+  color: var(--accent);
+  text-align: left;
+  padding: 15px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+}
+
+.tbl td {
+  padding: 20px 15px;
+  border-bottom: 1px solid var(--border);
+  color: #e6edf3;
+}
+
+.tbl tr:hover td {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  letter-spacing: 2px;
+  width: 100%;
+  border-top: 1px solid var(--border);
+}
+
+.footer {
+  padding: 40px 80px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.2);
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+@media screen and (max-width: 720px) {
+  .wrapper {
+    padding: 2.5rem;
+    border-radius: 16px;
+  }
+
+  .Profile {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .Profile img {
+    transform: rotate(0deg);
+    box-shadow: 0px 8px 0px var(--secondary);
+    width: 150px;
+    height: 150px;
+  }
+
+  .Profile h1 {
+    font-size: 2.8rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+    margin: 2rem 0 1rem;
+  }
+
+  .tbl {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page {
+    padding: 20px 10px;
+  }
+
+  .wrapper {
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+
+  .Profile h1 {
+    font-size: 2.2rem;
+  }
+
+  .Profile img {
+    width: 120px;
+    height: 120px;
+  }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+  
+  h2::before {
+    width: 25px;
+  }
+
+  .tbl td, .tbl th {
+    padding: 12px 10px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .wrapper {
+    padding: 1rem;
+  }
+
+  .Profile h1 {
+    font-size: 1.8rem;
+  }
+
+  .Profile img {
+    width: 100px;
+    height: 100px;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    gap: 10px;
+  }
+}

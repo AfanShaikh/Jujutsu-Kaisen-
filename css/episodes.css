@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: #0a0a0c;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.episode-card, .more_info {
+    background: #16161e;
+    width: 700px;
+    max-width: 100%;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    margin-bottom: 40px;
+}
+
+.episode-card::before, .more_info::before {
+    content: "";
+    position: absolute;
+    top: 15px; 
+    bottom: 15px;
+    left: 0;
+    width: 5px;
+    background: #6d28d9;
+    border-radius: 0 4px 4px 0;
+    box-shadow: 2px 0 12px rgba(109, 40, 217, 0.4);
+    transition: background 0.3s;
+}
+
+.episode-card:hover {
+    transform: translateY(-5px);
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    box-shadow: 0 25px 50px rgba(109, 40, 217, 0.15);
+}
+
+.episode-card:hover::before {
+    background: #a78bfa;
+}
+
+.episode-content {
+    padding: 30px 30px 30px 45px;
+}
+
+.episode-number {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.episode-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+}
+
+.episode-info {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.info-box {
+    background: rgba(35, 35, 46, 0.8);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #9ca3af;
+    border: 1px solid rgba(109, 40, 217, 0.2);
+}
+
+.description {
+    line-height: 1.8;
+    color: #c1c1c7;
+    font-size: 15px;
+}
+
+.watch-btn {
+    display: inline-block;
+    margin-top: 30px;
+    background: linear-gradient(135deg, #6d28d9, #4c1d95);
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: 0.3s ease;
+}
+
+.watch-btn:hover {
+    background: linear-gradient(135deg, #7c3aed, #5b21b6);
+    box-shadow: 0 8px 25px rgba(109, 40, 217, 0.4);
+    transform: translateY(-2px);
+}
+
+.more_info {
+    padding: 30px 30px 30px 45px; 
+    margin-top: 0;
+}
+
+.more_info h1 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    font-weight: 900;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.more_info h3 {
+    background: #23232e;
+    padding: 15px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #d1d5db;
+    margin-bottom: 12px;
+    font-weight: normal;
+    border-bottom: 1px solid #4c1d95;
+    transition: 0.3s;
+}
+
+.more_info h3:hover {
+    background: #2a2a38;
+    transform: translateX(5px);
+    color: #a78bfa;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(109, 40, 217, 0.2);
+    margin: 20px 0 60px 0;
+    width: 700px;
+}
+
+.footer {
+  padding: 40px 80px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.2);
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+@media(max-width:768px){
+    .episode-card, .more_info, hr {
+        width: 100%;
+    }
+    
+    .episode-title {
+        font-size: 28px;
+    }
+
+    .episode-content, .more_info {
+        padding: 25px 20px 25px 35px;
+    }
+}

@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f0f12;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.wrapper {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 0;
+  flex: 1;
+}
+
+section {
+  background-color: #1a1a1e;
+  margin-bottom: 40px;
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 6px solid #6d28d9;
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+section span {
+  flex-shrink: 0;
+}
+
+section img {
+  width: 220px;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+section .content-area {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Ensure the watch button is visible by default */
+.watch-btn {
+    display: block; 
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Ensure the video container doesn't take up space when closed */
+.video {
+    display: none; 
+    width: 100%;
+    margin-top: 15px;
+}
+
+.btn_cancel {
+    background: none;
+    border: none;
+    color: #ef4444;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 5px 0;
+    text-transform: uppercase;
+}
+
+.btn_cancel:hover {
+    color: #ff0000;
+    text-decoration: underline;
+}
+
+/* Ensure video wrapper is ready */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    border: 2px solid #6d28d9;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+h2 {
+  color: #a78bfa;
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+h4 {
+  color: #9ca3af;
+  font-weight: normal;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+h5 {
+  color: #ef4444;
+  font-size: 18px;
+  margin: 12px 0;
+  font-weight: bold;
+}
+
+p {
+  line-height: 1.6;
+  color: #cccccc;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.btn_1 {
+  background-color: #6d28d9;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+  width: fit-content;
+  transition: background 0.3s;
+}
+
+.btn_1:hover {
+  background-color: #4c1d95;
+}
+
+.footer {
+  padding: 40px 80px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.2);
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+  section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .btn_1 {
+    margin: 0 auto;
+  }
+}

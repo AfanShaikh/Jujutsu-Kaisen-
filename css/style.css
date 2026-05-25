@@ -1,0 +1,330 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", -apple-system, system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.85)),
+    url("../utils/yuji-itadori-3840x2160-9284.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  padding: 1.5rem 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8) 0%, transparent 100%);
+}
+
+.navbar {
+  width: 100%;
+}
+
+.nav-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+}
+
+.jjk_logo {
+  height: 35px;
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+  transition: 0.3s ease;
+}
+
+.jjk_logo:hover {
+  filter: drop-shadow(0 0 10px rgba(255, 1, 1, 0.938));
+  transform: scale(1.05);
+}
+
+.nav-wrapper a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-left: 3rem;
+  opacity: 0.5;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.nav-wrapper a:hover {
+  opacity: 1;
+  color: red;
+}
+
+.nav-wrapper a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -5px;
+  left: 0;
+  background-color: red;
+  transition: width 0.3s ease;
+}
+
+.nav-wrapper a:hover::after {
+  width: 100%;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 8%;
+  padding-top: 100px;
+}
+
+.container {
+  max-width: 500px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 20px 40px;
+  border-left: 3px solid red;
+  backdrop-filter: blur(5px);
+  text-align: left;
+}
+
+p {
+  line-height: 2.2;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 40px;
+  white-space: pre-line;
+  letter-spacing: 1px;
+  font-weight: 400;
+}
+
+.btn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 1, 1, 0.938);
+  padding: 12px 40px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:hover {
+  background: red;
+  color: #000;
+  border-color: red;
+  box-shadow: 0 0 25px rgba(255, 1, 1, 0.938);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 5px;
+  z-index: 1001;
+}
+
+.bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.footer {
+  padding: 40px 80px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.2);
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .menu-btn {
+    display: flex;
+  }
+
+  .nav-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 30px;
+  }
+
+  .nav-wrapper a {
+    display: none;
+  }
+
+  .navbar.is-open .nav-wrapper {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 75%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.98);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .navbar.is-open .nav-wrapper a {
+    display: block;
+    margin: 1.5rem 0;
+    font-size: 1rem;
+    opacity: 1;
+    letter-spacing: 2px;
+  }
+
+  .navbar.is-open .menu-btn {
+    position: fixed;
+    top: 1.5rem;
+    right: 30px;
+  }
+
+  main {
+    padding-left: 0;
+    padding-top: 100px;
+    justify-content: center;
+  }
+
+  .container {
+    width: 90%;
+    text-align: center;
+    border-left: none;
+    border-top: 3px solid red;
+    padding: 30px 20px;
+  }
+
+  .menu-btn.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .menu-btn.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-btn.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+}
+
+@media (max-width: 720px) {
+  .menu-btn {
+    display: flex;
+    z-index: 1001;
+  }
+
+  .nav-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 30px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.98);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .nav-links.is-open {
+    right: 0;
+  }
+
+  .nav-links a {
+    display: block !important;
+    margin: 1.5rem 0;
+    font-size: 1.1rem;
+    opacity: 1;
+    margin-left: 0;
+    letter-spacing: 2px;
+  }
+
+  main {
+    padding-left: 0;
+    padding-top: 120px;
+    justify-content: center;
+  }
+
+  .container {
+    width: 90%;
+    text-align: center;
+    border-left: none;
+    border-top: 3px solid red;
+    padding: 30px 20px;
+  }
+
+  .menu-btn.active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .menu-btn.active .bar:nth-child(2) { opacity: 0; }
+  .menu-btn.active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+}
+
+@media (max-width: 480px) {
+  .jjk_logo {
+    height: 28px;
+  }
+
+  p {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    white-space: normal;
+    margin-bottom: 30px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .nav-links {
+    width: 85%;
+  }
+}
+
+@media (max-width: 320px) {
+  p {
+    font-size: 0.75rem;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  .nav-links a {
+    font-size: 0.95rem;
+    margin: 1rem 0;
+  }
+}
