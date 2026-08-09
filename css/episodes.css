@@ -1,155 +1,157 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
-    background: #0a0a0c;
-    color: white;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    min-height: 100vh;
-    padding: 40px 20px;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #0a0a0c;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
 }
 
-.episode-card, .more_info {
-    background: #16161e;
-    width: 700px;
-    max-width: 100%;
-    border-radius: 12px;
-    position: relative;
-    overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
-    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
-    margin-bottom: 40px;
+.episode-card,
+.more_info {
+  background: #16161e;
+  width: 700px;
+  max-width: 100%;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  margin-bottom: 40px;
 }
 
-.episode-card::before, .more_info::before {
-    content: "";
-    position: absolute;
-    top: 15px; 
-    bottom: 15px;
-    left: 0;
-    width: 5px;
-    background: #6d28d9;
-    border-radius: 0 4px 4px 0;
-    box-shadow: 2px 0 12px rgba(109, 40, 217, 0.4);
-    transition: background 0.3s;
+.episode-card::before,
+.more_info::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  bottom: 15px;
+  left: 0;
+  width: 5px;
+  background: #6d28d9;
+  border-radius: 0 4px 4px 0;
+  box-shadow: 2px 0 12px rgba(109, 40, 217, 0.4);
+  transition: background 0.3s;
 }
 
 .episode-card:hover {
-    transform: translateY(-5px);
-    border: 1px solid rgba(139, 92, 246, 0.3);
-    box-shadow: 0 25px 50px rgba(109, 40, 217, 0.15);
+  transform: translateY(-5px);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  box-shadow: 0 25px 50px rgba(109, 40, 217, 0.15);
 }
 
 .episode-card:hover::before {
-    background: #a78bfa;
+  background: #a78bfa;
 }
 
 .episode-content {
-    padding: 30px 30px 30px 45px;
+  padding: 30px 30px 30px 45px;
 }
 
 .episode-number {
-    color: #a78bfa;
-    font-size: 12px;
-    font-weight: 800;
-    margin-bottom: 8px;
-    text-transform: uppercase;
-    letter-spacing: 3px;
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
 }
 
 .episode-title {
-    font-size: 36px;
-    margin-bottom: 20px;
-    font-weight: 900;
-    letter-spacing: -0.5px;
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
 }
 
 .episode-info {
-    display: flex;
-    gap: 12px;
-    margin-bottom: 25px;
-    flex-wrap: wrap;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
 }
 
 .info-box {
-    background: rgba(35, 35, 46, 0.8);
-    padding: 8px 16px;
-    border-radius: 6px;
-    font-size: 13px;
-    color: #9ca3af;
-    border: 1px solid rgba(109, 40, 217, 0.2);
+  background: rgba(35, 35, 46, 0.8);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #9ca3af;
+  border: 1px solid rgba(109, 40, 217, 0.2);
 }
 
 .description {
-    line-height: 1.8;
-    color: #c1c1c7;
-    font-size: 15px;
+  line-height: 1.8;
+  color: #c1c1c7;
+  font-size: 15px;
 }
 
 .watch-btn {
-    display: inline-block;
-    margin-top: 30px;
-    background: linear-gradient(135deg, #6d28d9, #4c1d95);
-    color: white;
-    padding: 14px 30px;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    transition: 0.3s ease;
+  display: inline-block;
+  margin-top: 30px;
+  background: linear-gradient(135deg, #6d28d9, #4c1d95);
+  color: white;
+  padding: 14px 30px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: 0.3s ease;
 }
 
 .watch-btn:hover {
-    background: linear-gradient(135deg, #7c3aed, #5b21b6);
-    box-shadow: 0 8px 25px rgba(109, 40, 217, 0.4);
-    transform: translateY(-2px);
+  background: linear-gradient(135deg, #7c3aed, #5b21b6);
+  box-shadow: 0 8px 25px rgba(109, 40, 217, 0.4);
+  transform: translateY(-2px);
 }
 
 .more_info {
-    padding: 30px 30px 30px 45px; 
-    margin-top: 0;
+  padding: 30px 30px 30px 45px;
+  margin-top: 0;
 }
 
 .more_info h1 {
-    font-size: 26px;
-    margin-bottom: 25px;
-    font-weight: 900;
-    color: #ffffff;
-    text-transform: uppercase;
+  font-size: 26px;
+  margin-bottom: 25px;
+  font-weight: 900;
+  color: #ffffff;
+  text-transform: uppercase;
 }
 
 .more_info h3 {
-    background: #23232e;
-    padding: 15px 20px;
-    border-radius: 6px;
-    font-size: 15px;
-    color: #d1d5db;
-    margin-bottom: 12px;
-    font-weight: normal;
-    border-bottom: 1px solid #4c1d95;
-    transition: 0.3s;
+  background: #23232e;
+  padding: 15px 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #d1d5db;
+  margin-bottom: 12px;
+  font-weight: normal;
+  border-bottom: 1px solid #4c1d95;
+  transition: 0.3s;
 }
 
 .more_info h3:hover {
-    background: #2a2a38;
-    transform: translateX(5px);
-    color: #a78bfa;
+  background: #2a2a38;
+  transform: translateX(5px);
+  color: #a78bfa;
 }
 
 hr {
-    border: 0;
-    height: 1px;
-    background: rgba(109, 40, 217, 0.2);
-    margin: 20px 0 60px 0;
-    width: 700px;
+  border: 0;
+  height: 1px;
+  background: rgba(109, 40, 217, 0.2);
+  margin: 20px 0 60px 0;
+  width: 700px;
 }
 
 .footer {
@@ -164,16 +166,157 @@ hr {
   margin: 0;
 }
 
-@media(max-width:768px){
-    .episode-card, .more_info, hr {
-        width: 100%;
-    }
-    
-    .episode-title {
-        font-size: 28px;
-    }
+@media (max-width: 720px) {
+  body {
+    padding: 30px 20px;
+  }
 
-    .episode-content, .more_info {
-        padding: 25px 20px 25px 35px;
-    }
+  .episode-card,
+  .more_info,
+  hr {
+    width: 100%;
+  }
+
+  .episode-title {
+    font-size: 28px;
+  }
+
+  .episode-content,
+  .more_info {
+    padding: 25px 20px 25px 35px;
+  }
+
+  .footer {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 25px 15px;
+  }
+
+  .episode-card,
+  .more_info {
+    border-radius: 10px;
+  }
+
+  .episode-card::before,
+  .more_info::before {
+    width: 4px;
+  }
+
+  .episode-content,
+  .more_info {
+    padding: 22px 18px 22px 25px;
+  }
+
+  .episode-number {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .episode-title {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  .episode-info {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .info-box {
+    padding: 7px 12px;
+    font-size: 12px;
+  }
+
+  .description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .watch-btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 25px;
+    padding: 13px 20px;
+    font-size: 13px;
+  }
+
+  .more_info h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .more_info h3 {
+    padding: 13px 15px;
+    font-size: 14px;
+  }
+
+  hr {
+    margin: 15px 0 40px;
+  }
+
+  .footer {
+    padding: 25px 15px;
+  }
+
+  .footer p {
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-width: 320px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  .episode-content,
+  .more_info {
+    padding: 18px 14px 18px 20px;
+  }
+
+  .episode-title {
+    font-size: 21px;
+  }
+
+  .episode-number {
+    font-size: 10px;
+  }
+
+  .description {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .info-box {
+    width: 100%;
+    padding: 7px 10px;
+  }
+
+  .watch-btn {
+    padding: 12px 15px;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .more_info h1 {
+    font-size: 19px;
+  }
+
+  .more_info h3 {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .footer {
+    padding: 20px 10px;
+  }
+
+  .footer p {
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
 }
